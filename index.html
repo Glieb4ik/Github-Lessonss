@@ -68,9 +68,57 @@
       background: var(--coral);
     }
 
+    .hobbies {
+      margin-top: 72px;
+      border-top: 1px solid #bac5bd;
+      padding-top: 30px;
+    }
+
+    .hobbies h2 {
+      margin: 0;
+      font-family: Georgia, serif;
+      font-size: 2rem;
+      font-weight: 400;
+    }
+
+    .hobby-intro {
+      max-width: 560px;
+      color: var(--muted);
+      line-height: 1.7;
+    }
+
+    .hobby-list {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+      margin: 28px 0 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .hobby-list li {
+      border-left: 3px solid var(--green);
+      padding: 16px;
+      background: rgba(255, 255, 255, 0.65);
+    }
+
+    .hobby-list h3 {
+      margin: 0 0 8px;
+      font-size: 1rem;
+    }
+
+    .hobby-list p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.92rem;
+      line-height: 1.6;
+    }
+
     @media (max-width: 520px) {
       main { padding: 48px 0; }
       .intro { font-size: 1rem; }
+      .hobbies { margin-top: 56px; }
+      .hobby-list { grid-template-columns: 1fr; }
     }
   </style>
 </head>
@@ -80,6 +128,25 @@
     <h1>Привіт, я <span>Ульяна</span></h1>
     <p class="intro">Мене звати Ульяна Тиховська. Це моя навчальна сторінка, на якій я розповідатиму трохи про себе.</p>
     <div class="rule" aria-hidden="true"></div>
+    <section class="hobbies" aria-labelledby="hobbies-title">
+      <p class="eyebrow">Поза навчанням</p>
+      <h2 id="hobbies-title">Мої захоплення</h2>
+      <p class="hobby-intro">У вільний час люблю знаходити натхнення у простих речах і пробувати щось нове.</p>
+      <ul class="hobby-list">
+        <li>
+          <h3>Читання</h3>
+          <p>Книжки відкривають нові світи та дарують цікаві ідеї.</p>
+        </li>
+        <li>
+          <h3>Музика</h3>
+          <p>Улюблені мелодії допомагають відпочити й надихають.</p>
+        </li>
+        <li>
+          <h3>Прогулянки</h3>
+          <p>Час на свіжому повітрі додає енергії та гарного настрою.</p>
+        </li>
+      </ul>
+    </section>
   </main>
 </body>
 </html>
